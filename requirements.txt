@@ -11,7 +11,7 @@ python-dotenv==1.0.1
 peft==0.10.0
 openai==1.14.3
 accelerate==0.33.0
-web3==6.18.0
+web3==7.15.0
 mnemonic==0.21
 sentencepiece==0.2.0
 prettytable==3.10.0
